@@ -48,6 +48,11 @@ echo "Output base:  $OUTPUT_BASE"
 echo "Start time:   $(date)"
 echo "=========================================="
 
+# 添加这些行                                                                                                            
+module purge                                                                                       
+module load cuda/11.8.0                                                                       
+module load gcc/9.2.0  
+
 # Activate conda environment
 export PYTHONPATH=${PROJECT_ROOT}:$PYTHONPATH
 
